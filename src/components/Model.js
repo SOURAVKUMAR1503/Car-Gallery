@@ -16,7 +16,7 @@ function Model() {
 
                         <div className="card-image">
 
-                            <img src={p1}></img>
+                            <img src={p1} alt="one"></img>
 
                                 <span className="model-number">01</span>
 
@@ -74,7 +74,7 @@ function Model() {
 
                         <div className="card-image">
 
-                            <img src={p2}></img>
+                            <img src={p2}  alt="two"></img>
 
                                 <span className="model-number">02</span>
 
@@ -138,7 +138,7 @@ function Model() {
 
                         <div className="card-image">
 
-                            <img src={p3}></img>
+                            <img src={p3}  alt="three"></img>
 
                                 <span className="model-number">03</span>
 
@@ -200,7 +200,7 @@ function Model() {
 
                         <div className="card-image">
 
-                            <img src={p4}></img>
+                            <img src={p4} alt="four"></img>
 
                                 <span className="model-number">04</span>
 
@@ -262,7 +262,7 @@ function Model() {
 
                         <div className="card-image">
 
-                            <img src={p5}></img>
+                            <img src={p5} alt="five"></img>
 
                                 <span className="model-number">05</span>
 
@@ -324,7 +324,7 @@ function Model() {
 
                         <div className="card-image">
 
-                            <img src={p6}></img>
+                            <img src={p6} alt="six"></img>
 
                                 <span className="model-number">06</span>
 
